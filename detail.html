@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Country Details | Country Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <img src="assets/world.png" alt="">
+    <h1>Country Explorer</h1>
+  </header>
+
+  <main>
+    <button id="back-button" class="button" type="button">Back</button>
+    <p id="detail-error" class="error" role="alert" hidden>Country details could not be loaded. Go back and select a country.</p>
+
+    <article id="country-detail" class="country-detail">
+      <img id="detail-flag" class="detail-flag" alt="">
+      <div class="detail-info">
+        <h2 id="detail-name"></h2>
+        <p><strong>Population:</strong> <span id="detail-population"></span></p>
+        <p><strong>Region:</strong> <span id="detail-region"></span></p>
+        <p><strong>Sub Region:</strong> <span id="detail-subregion"></span></p>
+        <p><strong>Capital:</strong> <span id="detail-capital"></span></p>
+        <p><strong>Currencies:</strong> <span id="detail-currencies"></span></p>
+        <p><strong>Languages:</strong> <span id="detail-languages"></span></p>
+      </div>
+    </article>
+  </main>
+
+  <script src="detail.js"></script>
+</body>
+</html>

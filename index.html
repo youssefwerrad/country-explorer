@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Country Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <img src="assets/world.png" alt="">
+    <h1>Country Explorer</h1>
+  </header>
+
+  <main>
+    <section class="filters" aria-label="Filter countries">
+      <div>
+        <label for="name-filter">Search by Country Name:</label>
+        <input id="name-filter" type="search" placeholder="Search by Country Name...">
+        <p id="name-error" class="error" role="alert"></p>
+      </div>
+      <div>
+        <label for="region-filter">Select a Region:</label>
+        <select id="region-filter"><option value="all">All Regions</option></select>
+      </div>
+      <div>
+        <label for="population-filter">Search by Population:</label>
+        <input id="population-filter" type="number" min="0" max="1500000000" value="0">
+        <small>Max - 1.5 billion (1500000000)</small>
+        <p id="population-error" class="error" role="alert"></p>
+      </div>
+    </section>
+    <div id="country-cards-container" aria-live="polite"></div>
+    <button id="show-more" type="button">Show More</button>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
